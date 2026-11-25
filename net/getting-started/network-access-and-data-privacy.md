@@ -55,7 +55,7 @@ A document can reference a resource by an absolute URL:
 * a linked picture or media in a presentation;
 * an external workbook link in a spreadsheet.
 
-Since version **26.10**, GroupDocs.Annotation **skips** such resources in every operation — `Get`, `Add`, `Save`, `GeneratePreview` and `GetDocumentInfo`. No request is made; a skipped image is rendered as an empty (transparent) placeholder, and the link is kept in the saved document. Resources stored inside the document — `cid:` parts of an e-mail, `data:` URIs, embedded pictures — are always loaded.
+Since version **26.10**, GroupDocs.Annotation **skips** such resources in every operation — `Get`, `Add`, `Save`, `GeneratePreview` and `GetDocumentInfo`. No request is made; a skipped image is rendered as an empty (transparent) placeholder, and the link is kept in the saved document. Resources stored inside the document — `cid:` parts of an e-mail, `data:` URIs, embedded pictures — are always loaded. The one exception in 26.10, `INCLUDEPICTURE` fields in RTF documents, is fixed in 26.11 (see [Measured behaviour](#measured-behaviour)).
 
 {{< alert style="warning" >}}
 **Versions before 26.10 load these resources by default and offer no switch to stop it.** If you process untrusted documents with an older version, upgrade, or block outbound traffic from the process as described in [Preventing outbound requests](#preventing-outbound-requests).
@@ -125,7 +125,28 @@ A metered license needs regular connectivity to report consumption. **A metered 
 
 GroupDocs.Annotation does not download documents by itself. The [load from URL]({{< ref "annotation/net/advanced-usage/loading/loading-documents-from-different-sources/load-document-from-url.md" >}}), FTP, Amazon S3 and Azure Blob storage examples download the document in **your** code and pass a `Stream` to the `Annotator`. If your application does not do this, these connections do not occur.
 
-<!-- Measured (format x API) table: add from the probe-harness run on 26.10.0 (ANNOTATIONNET-2663) before publishing. -->
+## Measured behaviour
+
+The statements above were verified by measurement: probe documents that reference resources on a local listener
+were processed with `Get`, `GetDocumentInfo`, `GeneratePreview`, `Save` and `Add` + `Save`, and every request that
+reached the listener was recorded (.NET 8, Windows).
+
+| Format | Referenced by the probe document | Default (`SkipExternalResources = true`) | `SkipExternalResources = false` | Handler that skips every resource |
+| --- | --- | --- | --- | --- |
+| HTML | `<img>`, `srcset`, `<picture>`, `<object>`, `<embed>`, SVG `<image>`, style sheets, `@import` | no requests | loaded in every operation | no requests |
+| EML, MHT, nested EML | remote images and style sheets in the HTML body | no requests | loaded in every operation | no requests |
+| DOCX | linked picture, `INCLUDEPICTURE` field | no requests | loaded by `GetDocumentInfo`, `GeneratePreview`, `Add` + `Save` | no requests |
+| ODT | linked picture | no requests | loaded by `GetDocumentInfo`, `GeneratePreview`, `Add` + `Save` | no requests |
+| RTF | `INCLUDEPICTURE` field, linked picture | no requests (see the note below) | loaded in every operation | no requests |
+| PPTX | linked picture, linked video poster | no requests | loaded by `GeneratePreview`, `Save`, `Add` + `Save` | no requests |
+| XLSX, ODS | external workbook link, web query, `WEBSERVICE()` | no requests | no requests | no requests |
+| PDF, VSDX | external references | no requests | no requests | no requests |
+
+In none of the formats were hyperlinks, form actions, scripts or URLs written as plain text requested.
+
+{{< alert style="warning" >}}
+**RTF in version 26.10.** GroupDocs.Annotation 26.10 still downloads pictures referenced by an `INCLUDEPICTURE` field in RTF documents, even with the default settings or a handler that skips them. This is fixed in version 26.11. If you process untrusted RTF documents with 26.10, block outbound traffic from the process as described below.
+{{< /alert >}}
 
 ## Preventing outbound requests
 
