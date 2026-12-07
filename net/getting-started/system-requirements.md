@@ -38,33 +38,19 @@ GroupDocs.Annotation for .NET supports any 32-bit or 64-bit operating system w
 
 ## Supported Frameworks
 
-GroupDocs.Annotation for .NET supports .NET frameworks:
+GroupDocs.Annotation for .NET ships a separate build for each of the following target frameworks. The `GroupDocs.Annotation` NuGet package selects the matching build for your project automatically.
 
-### .NET Core
+| Build | Use with | NuGet runtime package |
+|---|---|---|
+| `net462` | .NET Framework 4.6.2 – 4.7.2 | `GroupDocs.Annotation.Net462` |
+| `net48` | .NET Framework 4.8, 4.8.1 (since 26.12) | `GroupDocs.Annotation.Net48` |
+| `net6.0` | .NET 6, .NET 7 | `GroupDocs.Annotation.Net60` |
+| `net8.0` | .NET 8, .NET 9 | `GroupDocs.Annotation.Net80` |
+| `net10.0` | .NET 10 and later (since 26.12) | `GroupDocs.Annotation.Net100` |
 
-*   .NET Core 3.1
+{{< alert style="info" >}}Microsoft ends support for .NET Framework 4.6.2 on January 12, 2027. The `net462` build will be shipped as deprecated for a few more months after that date and then removed; .NET Framework 4.8 will become the minimum supported .NET Framework version. We recommend moving .NET Framework projects to 4.8.{{< /alert >}}
 
-### .NET Standard
-
-*   .NET Standard 2.1
-
-### .NET Frameworks
-
-*   .NET Framework 2.0 (until GroupDocs.Annotation 22.5)
-*   .NET Framework 3.5 (until GroupDocs.Annotation 22.5)
-*   .NET Framework 4.0
-*   .NET Framework 4.5.0
-*   .NET Framework 4.5.1
-*   .NET Framework 4.5.2
-*   .NET Framework 4.6.0
-*   .NET Framework 4.6.2
-*   .NET Framework 4.5.0
-*   .NET Framework 4.5.1
-*   .NET Framework 4.6.0
-*   .NET Framework 4.6.2
-*   .NET Framework 4.7
-*   .NET Framework 4.7.2
-*   .NET Framework 4.8
+Earlier versions of GroupDocs.Annotation also supported .NET Framework 2.0 and 3.5 (until 22.5), .NET Framework 4.0 – 4.5.2, .NET Core 3.1 and .NET Standard 2.1.
 
 ## Development Environments
 

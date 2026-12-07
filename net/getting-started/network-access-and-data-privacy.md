@@ -55,7 +55,7 @@ A document can reference a resource by an absolute URL:
 * a linked picture or media in a presentation;
 * an external workbook link in a spreadsheet.
 
-Since version **26.10**, GroupDocs.Annotation **skips** such resources in every operation — `Get`, `Add`, `Save`, `GeneratePreview` and `GetDocumentInfo`. No request is made; a skipped image is rendered as an empty (transparent) placeholder, and the link is kept in the saved document. Resources stored inside the document — `cid:` parts of an e-mail, `data:` URIs, embedded pictures — are always loaded. The one exception in 26.10, `INCLUDEPICTURE` fields in RTF documents, is fixed in 26.11 (see [Measured behaviour](#measured-behaviour)).
+Since version **26.10**, GroupDocs.Annotation **skips** such resources in every operation — `Get`, `Add`, `Save`, `GeneratePreview` and `GetDocumentInfo`. No request is made; a skipped image is rendered as an empty (transparent) placeholder, and the link is kept in the saved document. Resources stored inside the document — `cid:` parts of an e-mail, `data:` URIs, embedded pictures — are always loaded. The one exception in 26.10, `INCLUDEPICTURE` fields in RTF documents, is fixed in 26.12 (see [Measured behaviour](#measured-behaviour)).
 
 {{< alert style="warning" >}}
 **Versions before 26.10 load these resources by default and offer no switch to stop it.** If you process untrusted documents with an older version, upgrade, or block outbound traffic from the process as described in [Preventing outbound requests](#preventing-outbound-requests).
@@ -145,7 +145,7 @@ reached the listener was recorded (.NET 8, Windows).
 In none of the formats were hyperlinks, form actions, scripts or URLs written as plain text requested.
 
 {{< alert style="warning" >}}
-**RTF in version 26.10.** GroupDocs.Annotation 26.10 still downloads pictures referenced by an `INCLUDEPICTURE` field in RTF documents, even with the default settings or a handler that skips them. This is fixed in version 26.11. If you process untrusted RTF documents with 26.10, block outbound traffic from the process as described below.
+**RTF in version 26.10.** GroupDocs.Annotation 26.10 still downloads pictures referenced by an `INCLUDEPICTURE` field in RTF documents, even with the default settings or a handler that skips them. This is fixed in version 26.12. If you process untrusted RTF documents with 26.10, block outbound traffic from the process as described below.
 {{< /alert >}}
 
 ## Preventing outbound requests

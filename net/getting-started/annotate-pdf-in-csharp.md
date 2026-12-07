@@ -51,7 +51,7 @@ Clone it and run `dotnet run --project src/AnnotatePdf -- info samples/quarterly
 
 ## Before you start
 
-* .NET 8.0 or later (the library also supports .NET Framework 4.6.2 and .NET 6).
+* .NET 8.0 or later (the library also supports .NET Framework 4.6.2 and 4.8, and .NET 6).
 * The package from NuGet:
 
 {{< tabs "install">}}
