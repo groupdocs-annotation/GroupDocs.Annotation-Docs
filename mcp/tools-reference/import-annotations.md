@@ -7,7 +7,7 @@ description: "The import_annotations MCP tool merges annotations from an XML fil
 keywords: import_annotations MCP tool, merge annotations documents, apply annotations to new version, combine reviewer comments MCP
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

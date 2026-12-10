@@ -7,11 +7,11 @@ description: "Complete reference of every tool the GroupDocs.Annotation MCP serv
 keywords: MCP tools list document annotation, add_annotation MCP tool parameters, get_annotations MCP, annotation replies MCP, MCP tools reference
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 
-Complete reference of every tool the GroupDocs.Annotation MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.9.0** (raw capture: `tools-list.generated.json` in this section's source).
+Complete reference of every tool the GroupDocs.Annotation MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.12.1** (raw capture: `tools-list.generated.json` in this section's source).
 
 | Tool | What it does |
 |---|---|

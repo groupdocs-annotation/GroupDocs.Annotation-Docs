@@ -7,7 +7,7 @@ description: "The add_reply MCP tool adds a reply to an existing annotation, tur
 keywords: add_reply MCP tool, reply to annotation AI agent, document comment thread MCP, review workflow annotations
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

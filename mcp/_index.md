@@ -98,5 +98,6 @@ A PDF reader can annotate a PDF. Choose this server when you need: the **same an
 
 * [Quick start]({{< ref "annotation/mcp/getting-started/_index.md" >}}) · [Use cases]({{< ref "annotation/mcp/use-cases/_index.md" >}}) · [Troubleshooting & FAQ]({{< ref "annotation/mcp/troubleshooting-faq.md" >}})
 * GitHub: [server source](https://github.com/groupdocs-annotation/GroupDocs.Annotation.Mcp) · [installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer) · [integration tests](https://github.com/groupdocs-annotation/GroupDocs.Annotation.Mcp.Tests)
-* [NuGet package](https://www.nuget.org/packages/GroupDocs.Annotation.Mcp) · [Docker image](https://github.com/orgs/groupdocs-annotation/packages/container/package/annotation-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-annotation/groupdocs-annotation-mcp)
+* [Product page](https://products.groupdocs.com/annotation/mcp/) · [NuGet package](https://www.nuget.org/packages/GroupDocs.Annotation.Mcp) · [Docker image](https://github.com/orgs/groupdocs-annotation/packages/container/package/annotation-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-annotation/groupdocs-annotation-mcp)
+* [Other GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/) — every server with its version, install command and links
 * Questions: [Annotation forum](https://forum.groupdocs.com/c/annotation/10)

@@ -7,7 +7,7 @@ description: "The remove_replies MCP tool removes replies from annotations — b
 keywords: remove_replies MCP tool, delete annotation replies, remove comments by user MCP, clean up document threads
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

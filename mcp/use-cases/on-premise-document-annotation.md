@@ -59,10 +59,10 @@ docker run --rm -i --user "$(id -u):$(id -g)" \
   -v /srv/licenses:/license:ro \
   -e GROUPDOCS_MCP_STORAGE_PATH=/data \
   -e GROUPDOCS_LICENSE_PATH=/license/GroupDocs.Annotation.lic \
-  ghcr.io/groupdocs-annotation/annotation-net-mcp:26.9.0
+  ghcr.io/groupdocs-annotation/annotation-net-mcp:26.12.1
 ```
 
-* Pin the tag (`:26.9.0`, not `:latest`) so a rebuild cannot change behaviour underneath you.
+* Pin the tag (`:26.12.1`, not `:latest`) so a rebuild cannot change behaviour underneath you.
 * `--user "$(id -u):$(id -g)"` (Linux) lets the container, which runs as a non-root user, write into a folder you own. A JSON client config runs no shell to expand it — write the numbers: `"--user", "1000:1000"`.
 * Mount the licence read-only; mount only the folders the agent should reach.
 * Images are multi-arch (linux/amd64 + linux/arm64) and carry every native dependency, which also removes the `libgdiplus` class of problem, with one exception. `generate_pages_preview` currently fails for PDF files on Linux, including the Docker image, with a `TypeInitializationException` for `Gdip` (`System.Drawing.Common` is not supported on non-Windows platforms); Word and other Office documents render, and on Windows with `dnx` every format renders. The other 10 tools are unaffected.

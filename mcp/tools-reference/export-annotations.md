@@ -7,7 +7,7 @@ description: "The export_annotations MCP tool extracts a document's annotations 
 keywords: export_annotations MCP tool, export PDF annotations XML, save annotations separately, migrate annotations between documents
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

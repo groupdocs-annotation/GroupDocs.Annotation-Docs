@@ -7,7 +7,7 @@ description: "The generate_pages_preview MCP tool renders document pages as PNG 
 keywords: generate_pages_preview MCP tool, render document page PNG AI, show document to agent, inline image MCP tool
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

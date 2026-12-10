@@ -7,7 +7,7 @@ description: "The get_annotations MCP tool lists every annotation in a document 
 keywords: get_annotations MCP tool, list annotations JSON, read PDF comments AI agent, review annotations MCP
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

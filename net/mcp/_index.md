@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Annotation MCP server on 
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Annotation.Mcp`](https://www.nuget.org/packages/GroupDocs.Annotation.Mcp) (current **26.9.0**) |
+| Package | [`GroupDocs.Annotation.Mcp`](https://www.nuget.org/packages/GroupDocs.Annotation.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Annotation.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-annotation/annotation-net-mcp` · `groupdocs/annotation-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

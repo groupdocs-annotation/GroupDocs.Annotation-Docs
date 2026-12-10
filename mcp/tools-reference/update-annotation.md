@@ -7,7 +7,7 @@ description: "The update_annotation MCP tool edits an existing annotation's mess
 keywords: update_annotation MCP tool, edit annotation AI agent, move annotation MCP, change comment text document
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -114,8 +114,8 @@ Ask your agent *"what is the license status of the annotation server?"*. The [`g
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Annotation.Mcp", "version": "26.9.0" },
-  "engine": { "name": "GroupDocs.Annotation", "version": "26.6.0.0" }
+  "server": { "name": "GroupDocs.Annotation.Mcp", "version": "26.12.1" },
+  "engine": { "name": "GroupDocs.Annotation", "version": "26.12.0.0" }
 }
 ```
 

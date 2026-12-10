@@ -7,7 +7,7 @@ description: "The remove_annotations MCP tool removes annotations from a documen
 keywords: remove_annotations MCP tool, delete annotations PDF AI, clear comments document MCP, strip annotations before sharing
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

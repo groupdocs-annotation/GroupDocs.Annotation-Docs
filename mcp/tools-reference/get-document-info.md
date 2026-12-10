@@ -7,7 +7,7 @@ description: "The get_document_info MCP tool returns file type, page count, size
 keywords: get_document_info MCP, MCP document info tool, page count before annotating, ai agent inspect document
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

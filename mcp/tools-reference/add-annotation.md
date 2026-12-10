@@ -7,7 +7,7 @@ description: "The add_annotation MCP tool adds a highlight, comment, arrow, area
 keywords: add_annotation MCP tool, highlight PDF with AI agent, add comment to document MCP, annotate document AI
 productName: GroupDocs.Annotation MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 
